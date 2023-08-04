@@ -1,5 +1,6 @@
 ![](https://static.boredpanda.com/blog/wp-content/uploads/2018/09/dogs-look-like-owners-gerrard-gethings-fb7.png)
-Image source: https://github.com/miaoxu-ml-uq/ai-grooming/assets/77033368/3339f8a4-518d-4099-b482-5f6752ab4e47
+Image source: https://static.boredpanda.com/blog/wp-content/uploads/2018/09/dogs-look-like-owners-gerrard-gethings-fb7.png
+
 
 
 
