@@ -1,3 +1,6 @@
+![](https://static.boredpanda.com/blog/wp-content/uploads/2018/09/dogs-look-like-owners-gerrard-gethings-fb7.png)
+
+
 # Image Generation Paper List
 
 ## 1. [Generative Adversarial Networks (GANs)](https://arxiv.org/abs/1406.2661)
