@@ -4,6 +4,7 @@
 ### 1.1 [cGAN](https://arxiv.org/abs/1411.1784)
 ### 1.2 [DCGAN](https://arxiv.org/abs/1511.06434)
 ### 1.3 [Wasserstein GAN](https://arxiv.org/abs/1701.07875)
+[codes](https://github.com/hklchung/GAN-GenerativeAdversarialNetwork)
 
 ## 2. [Style transfer](https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Gatys_Image_Style_Transfer_CVPR_2016_paper.pdf)
 [demos and codes](https://github.com/titu1994/Neural-Style-Transfer)
